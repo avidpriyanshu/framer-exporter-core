@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+dist/
+build/
+exports/
+*.log
+.DS_Store
+.vscode/
+.idea/
+coverage/
+.nyc_output/
